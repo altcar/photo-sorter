@@ -1,0 +1,19 @@
+{
+  "source_dir": "/mnt/friendly/save/userdata/Pictures",
+  "data_dir": "/home/over/opencode-linux-x64/photo-sorter/data-pictures",
+  "model": "siglip",
+  "label_threshold": 0.02,
+  "top_labels": 6,
+  "event_gap_minutes": 45,
+  "event_min_photos": 2,
+  "event_sim_threshold": 0.42,
+  "near_dup_threshold": 0.97,
+  "face_min_size": 24,
+  "face_cluster_threshold": 0.3,
+  "thumb_size": 360,
+  "device": "cuda",
+  "batch_size": 16,
+  "host": "127.0.0.1",
+  "port": 7861,
+  "extras": {"extra_labels": []}
+}

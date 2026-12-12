@@ -1,0 +1,22 @@
+# Install into the existing ML venv with --no-deps so pip does not try to
+# rebuild Pillow for Python 3.14 (torch/torchvision/transformers/Pillow/numpy
+# are already present in /mnt/friendly/igmlvenv):
+#
+#   /mnt/friendly/igmlvenv/bin/pip install --no-deps -r requirements.txt
+#
+sentence-transformers>=6.0
+scikit-learn>=1.5
+pillow-heif>=1.0
+facenet-pytorch>=2.5.3
+flask>=3.0
+tqdm>=4.66
+protobuf
+joblib
+cloudpickle
+narwhals
+threadpoolctl
+werkzeug
+jinja2
+itsdangerous
+click
+blinker
